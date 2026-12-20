@@ -1,0 +1,30 @@
+{
+  "name": "momox-newswire",
+  "version": "1.1.0",
+  "description": "MomoX NewsWire v1.1 — Automated RSS/Atom-to-Telegram news publisher on Cloudflare Workers & D1 by MomoX Verse (@Its_MomoSama).",
+  "private": false,
+  "license": "MIT",
+  "author": "MomoX Verse (@Its_MomoSama) <https://t.me/Its_MomoSama>",
+  "homepage": "https://t.me/Its_MomoSama",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:migrate:local": "wrangler d1 migrations apply momox_newswire_db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply momox_newswire_db --remote",
+    "verify:feeds": "node scripts/verify-feeds.mjs",
+    "setup": "bash scripts/setup.sh"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20250408.0",
+    "typescript": "5.7.3",
+    "vitest": "2.1.8",
+    "wrangler": "3.114.17"
+  }
+}

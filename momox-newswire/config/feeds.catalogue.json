@@ -1,0 +1,290 @@
+{
+  "version": "1.0.0",
+  "brand": "MomoX Verse",
+  "owner": "@Its_MomoSama",
+  "verified_at_utc": "2026-12-20T14:07:00Z",
+  "notice": "All feed URLs below are official publisher syndication feeds verified for headlines, short excerpts, and original article links. Respect each publisher's terms of use and copyright notices.",
+  "categories": [
+    "india",
+    "world",
+    "tech",
+    "business",
+    "science",
+    "sports",
+    "entertainment",
+    "gaming",
+    "crypto"
+  ],
+  "feeds": [
+    {
+      "slug": "the-hindu-national",
+      "name": "The Hindu - National",
+      "category": "india",
+      "feed_url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "site_url": "https://www.thehindu.com/news/national/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "The Hindu"
+    },
+    {
+      "slug": "livemint-news",
+      "name": "Livemint - News",
+      "category": "india",
+      "feed_url": "https://www.livemint.com/rss/news",
+      "site_url": "https://www.livemint.com/news",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Livemint"
+    },
+    {
+      "slug": "ndtv-india",
+      "name": "NDTV - India News",
+      "category": "india",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "site_url": "https://www.ndtv.com/india",
+      "format": "rss",
+      "language": "en",
+      "attribution": "NDTV"
+    },
+    {
+      "slug": "bbc-world",
+      "name": "BBC News - World",
+      "category": "world",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "site_url": "https://www.bbc.com/news/world",
+      "format": "rss",
+      "language": "en",
+      "attribution": "BBC News"
+    },
+    {
+      "slug": "aljazeera-world",
+      "name": "Al Jazeera - News",
+      "category": "world",
+      "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "site_url": "https://www.aljazeera.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Al Jazeera"
+    },
+    {
+      "slug": "npr-world",
+      "name": "NPR - World",
+      "category": "world",
+      "feed_url": "https://feeds.npr.org/1004/rss.xml",
+      "site_url": "https://www.npr.org/sections/world/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "NPR"
+    },
+    {
+      "slug": "techcrunch",
+      "name": "TechCrunch",
+      "category": "tech",
+      "feed_url": "https://techcrunch.com/feed/",
+      "site_url": "https://techcrunch.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "TechCrunch"
+    },
+    {
+      "slug": "the-verge",
+      "name": "The Verge",
+      "category": "tech",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "site_url": "https://www.theverge.com/",
+      "format": "atom",
+      "language": "en",
+      "attribution": "The Verge"
+    },
+    {
+      "slug": "wired",
+      "name": "Wired",
+      "category": "tech",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "site_url": "https://www.wired.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "WIRED"
+    },
+    {
+      "slug": "bbc-business",
+      "name": "BBC News - Business",
+      "category": "business",
+      "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "site_url": "https://www.bbc.com/news/business",
+      "format": "rss",
+      "language": "en",
+      "attribution": "BBC News"
+    },
+    {
+      "slug": "livemint-markets",
+      "name": "Livemint - Markets",
+      "category": "business",
+      "feed_url": "https://www.livemint.com/rss/markets",
+      "site_url": "https://www.livemint.com/market",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Livemint"
+    },
+    {
+      "slug": "the-hindu-business",
+      "name": "The Hindu - Business",
+      "category": "business",
+      "feed_url": "https://www.thehindu.com/business/feeder/default.rss",
+      "site_url": "https://www.thehindu.com/business/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "The Hindu"
+    },
+    {
+      "slug": "bbc-science",
+      "name": "BBC News - Science & Environment",
+      "category": "science",
+      "feed_url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "site_url": "https://www.bbc.com/news/science_and_environment",
+      "format": "rss",
+      "language": "en",
+      "attribution": "BBC News"
+    },
+    {
+      "slug": "sciencedaily-top",
+      "name": "ScienceDaily - Top Science",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/top/science.xml",
+      "site_url": "https://www.sciencedaily.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "ScienceDaily"
+    },
+    {
+      "slug": "the-hindu-science",
+      "name": "The Hindu - Science",
+      "category": "science",
+      "feed_url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "site_url": "https://www.thehindu.com/sci-tech/science/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "The Hindu"
+    },
+    {
+      "slug": "bbc-sport",
+      "name": "BBC Sport",
+      "category": "sports",
+      "feed_url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "site_url": "https://www.bbc.com/sport",
+      "format": "rss",
+      "language": "en",
+      "attribution": "BBC Sport"
+    },
+    {
+      "slug": "espn-top",
+      "name": "ESPN Top Headlines",
+      "category": "sports",
+      "feed_url": "https://www.espn.com/espn/rss/news",
+      "site_url": "https://www.espn.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "ESPN"
+    },
+    {
+      "slug": "the-hindu-sport",
+      "name": "The Hindu - Sport",
+      "category": "sports",
+      "feed_url": "https://www.thehindu.com/sport/feeder/default.rss",
+      "site_url": "https://www.thehindu.com/sport/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "The Hindu"
+    },
+    {
+      "slug": "bbc-entertainment",
+      "name": "BBC News - Entertainment & Arts",
+      "category": "entertainment",
+      "feed_url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+      "site_url": "https://www.bbc.com/news/entertainment_and_arts",
+      "format": "rss",
+      "language": "en",
+      "attribution": "BBC News"
+    },
+    {
+      "slug": "variety",
+      "name": "Variety",
+      "category": "entertainment",
+      "feed_url": "https://variety.com/feed/",
+      "site_url": "https://variety.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Variety"
+    },
+    {
+      "slug": "hollywood-reporter",
+      "name": "The Hollywood Reporter",
+      "category": "entertainment",
+      "feed_url": "https://www.hollywoodreporter.com/feed/",
+      "site_url": "https://www.hollywoodreporter.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "The Hollywood Reporter"
+    },
+    {
+      "slug": "ign-all",
+      "name": "IGN All",
+      "category": "gaming",
+      "feed_url": "https://feeds.feedburner.com/ign/all",
+      "site_url": "https://www.ign.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "IGN"
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon",
+      "category": "gaming",
+      "feed_url": "https://www.polygon.com/rss/index.xml",
+      "site_url": "https://www.polygon.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Polygon"
+    },
+    {
+      "slug": "kotaku",
+      "name": "Kotaku",
+      "category": "gaming",
+      "feed_url": "https://kotaku.com/rss",
+      "site_url": "https://kotaku.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Kotaku"
+    },
+    {
+      "slug": "cointelegraph",
+      "name": "Cointelegraph",
+      "category": "crypto",
+      "feed_url": "https://cointelegraph.com/rss",
+      "site_url": "https://cointelegraph.com/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Cointelegraph"
+    },
+    {
+      "slug": "decrypt",
+      "name": "Decrypt",
+      "category": "crypto",
+      "feed_url": "https://decrypt.co/feed",
+      "site_url": "https://decrypt.co/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "Decrypt"
+    },
+    {
+      "slug": "the-block",
+      "name": "The Block",
+      "category": "crypto",
+      "feed_url": "https://www.theblock.co/rss.xml",
+      "site_url": "https://www.theblock.co/",
+      "format": "rss",
+      "language": "en",
+      "attribution": "The Block"
+    }
+  ]
+}

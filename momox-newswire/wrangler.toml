@@ -1,0 +1,45 @@
+# =============================================================================
+# MomoX NewsWire v1.1 — Cloudflare Workers Configuration
+# Brand: MomoX Verse | Owner: @Its_MomoSama (https://t.me/Its_MomoSama)
+# License: MIT
+# =============================================================================
+
+name = "momox-newswire"
+main = "src/index.ts"
+compatibility_date = "2025-02-14"
+workers_dev = true
+
+[observability]
+enabled = true
+
+# Scheduled publishing every 15 minutes (free-tier friendly: 96 runs/day)
+[triggers]
+crons = ["*/15 * * * *"]
+
+# Cloudflare D1 Database Binding
+# Replace `database_id` after running: npx wrangler d1 create momox_newswire_db
+[[d1_databases]]
+binding = "DB"
+database_name = "momox_newswire_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Non-sensitive runtime configuration (override as needed)
+[vars]
+APP_NAME = "MomoX NewsWire"
+APP_VERSION = "1.1.0"
+BRAND_NAME = "MomoX Verse"
+OWNER_HANDLE = "@Its_MomoSama"
+OWNER_URL = "https://t.me/Its_MomoSama"
+DEFAULT_RETENTION_DAYS = "30"
+DEFAULT_MAX_ARTICLE_AGE_HOURS = "24"
+DEFAULT_BRANDING_INTERVAL_HOURS = "72"
+MAX_FEEDS_PER_RUN = "15"
+FEED_FETCH_TIMEOUT_MS = "10000"
+TELEGRAM_TIMEOUT_MS = "12000"
+LOG_LEVEL = "info"
+
+# Required Secrets (NEVER hardcode here — set via `npx wrangler secret put`):
+#   TELEGRAM_BOT_TOKEN       - Bot token from @BotFather
+#   TELEGRAM_WEBHOOK_SECRET  - Random 32+ char secret passed to setWebhook
+#   ADMIN_USER_IDS           - Comma-separated numeric Telegram user IDs (e.g. "123456789,987654321")
